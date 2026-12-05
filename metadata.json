@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Tập Tin Học",
+  "description": "Ứng dụng ôn tập trắc nghiệm môn Tin học dành cho học sinh với chế độ luyện tập tức thì, bảng xếp hạng, huy hiệu và trang quản lý giáo viên kết nối Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
